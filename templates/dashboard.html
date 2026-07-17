@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>EMS</h2>
+
+    <ul>
+
+        <li>Dashboard</li>
+        <li>Employees</li>
+        <li>Add Employee</li>
+        <li>Reports</li>
+        <li>Settings</li>
+
+    </ul>
+
+</div>
+
+<div class="main-content">
+
+    <div class="header">
+
+        <h2>Employee Management System</h2>
+
+        <form action="/logout" method="POST">
+            <button>Logout</button>
+        </form>
+
+    </div>
+
+    <div class="welcome">
+
+        <h1>Welcome Ishika👋</h1>
+
+        <p>Have a great day.</p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Total Employees</h3>
+
+            <h2>150</h2>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Active Records</h3>
+
+            <h2>135</h2>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Recently Added</h3>
+
+            <h2>15</h2>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
