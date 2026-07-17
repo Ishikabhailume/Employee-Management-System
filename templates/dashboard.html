@@ -1,9 +1,8 @@
 <!DOCTYPE html>
 <html>
-
 <head>
 
-    <title>Dashboard</title>
+    <title>Employee Dashboard</title>
 
     <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
 
@@ -16,13 +15,11 @@
     <h2>EMS</h2>
 
     <ul>
-
-        <li>Dashboard</li>
-        <li>Employees</li>
-        <li>Add Employee</li>
-        <li>Reports</li>
+        <li> Dashboard</li>
+        <li> Employees</li>
+        <li>  Add Employee</li>
+        <li> Reports</li>
         <li>Settings</li>
-
     </ul>
 
 </div>
@@ -41,9 +38,15 @@
 
     <div class="welcome">
 
-        <h1>Welcome Ishika👋</h1>
+        <h1>Welcome Ishika 👋</h1>
 
-        <p>Have a great day.</p>
+        <p>Have a nice day.</p>
+
+    </div>
+
+    <div class="search-box">
+
+        <input type="text" placeholder="Search Employee">
 
     </div>
 
@@ -75,8 +78,45 @@
 
     </div>
 
+    <div class="table-section">
+
+        <h2>Recent Employees</h2>
+
+        <table>
+
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>City</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Rahul</td>
+                <td>IT</td>
+                <td>Pune</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Priya</td>
+                <td>HR</td>
+                <td>Mumbai</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Amit</td>
+                <td>Finance</td>
+                <td>Nashik</td>
+            </tr>
+
+        </table>
+
+    </div>
+
 </div>
 
 </body>
-
 </html>
